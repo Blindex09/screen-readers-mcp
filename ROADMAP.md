@@ -3172,7 +3172,10 @@ rather than before it.
     reconciled by a drift gate of the same shape as `gate-schema` and
     `gate-binding`, which cannot cry wolf because both sides are machine-readable.
     That is a next-phase conversation. Do not build the gate above without
-    revisiting this first. Spec: none yet.
+    revisiting this first. Spec:
+    [0064-the-board-status-has-an-owner.md](specs/0064-the-board-status-has-an-owner.md)
+    (a discussion draft of 2026-12-06 that revisits the hold, awaiting review;
+    nothing is built until its questions are answered).
 11.21. **Done (PR #64, 2026-08-18)** — E, the settle answers about emission, not
     about audio (lane 1, bridge; small). Found live on 2026-08-18 running 11.12's
     checklist. Spec 0025 narrowed
